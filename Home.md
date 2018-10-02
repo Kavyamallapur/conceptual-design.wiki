@@ -28,6 +28,11 @@ Task 2.3: Functional Structure (Write detailed system sub functions for each Use
 Task 2.4: List the inputs, outputs of the system and represent black box model
 
 
+![2 4](https://user-images.githubusercontent.com/42692629/46335861-8bc8c080-c646-11e8-81a9-66f0bcbc0acc.PNG)
+![2 4 1](https://user-images.githubusercontent.com/42692629/46335869-91260b00-c646-11e8-9dc6-42bbab768dc8.PNG)
+
+
+
 
 Task 2.5: Write the glass box representation of the above system
 
