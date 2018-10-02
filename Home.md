@@ -46,7 +46,7 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 
 
 
-![2 7](https://user-images.githubusercontent.com/42692629/46331457-b3fbf380-c635-11e8-833d-58e4cee9d6db.PNG)
+![mean 1](https://user-images.githubusercontent.com/42692629/46332160-c9bee800-c638-11e8-9f8b-26a84d7c9bd4.PNG)
 
 
 
