@@ -21,6 +21,9 @@ Task 2.2: Write Use case diagram to represent the above system
 Task 2.3: Functional Structure (Write detailed system sub functions for each Use Case)
 
 
+![2 3](https://user-images.githubusercontent.com/42692629/46335795-47d5bb80-c646-11e8-805b-759420bbc67f.PNG)
+
+
 
 Task 2.4: List the inputs, outputs of the system and represent black box model
 
