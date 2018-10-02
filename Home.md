@@ -11,11 +11,11 @@
 ![2 1](https://user-images.githubusercontent.com/42692629/46301049-dbfe3f00-c5c2-11e8-8f30-5909c6494425.PNG)
 
 
-Task 2.2: Write Use case diagram to represent the above system. 
+Task 2.2: Write Use case diagram to represent the above system
 
 
 
-![2 2](https://user-images.githubusercontent.com/42692629/46301494-1a482e00-c5c4-11e8-80e7-9b655da97a87.PNG)
+
 
 
 
@@ -80,6 +80,11 @@ Task 2.7: In the above table draw the selection path showing the concepts Draw t
 
 
 # Concept 4
+
+
+
+![pic 4](https://user-images.githubusercontent.com/42692629/46331921-bd865b00-c637-11e8-97a5-0ae55b7ec27d.PNG)
+
 
 
 
