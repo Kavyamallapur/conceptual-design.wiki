@@ -33,8 +33,17 @@ MISSILE LAUNCHER
 
 
 
+
+
 Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means) 
  
+
+
+
+
+![2 7](https://user-images.githubusercontent.com/42692629/46331457-b3fbf380-c635-11e8-833d-58e4cee9d6db.PNG)
+
+
 
 
 
