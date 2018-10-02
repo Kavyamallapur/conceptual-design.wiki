@@ -47,6 +47,19 @@ Task 2.6: Complete the morphological chart by exploring the other alternative me
 
 
 
+Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below. 
+
+
+Concept 1 
+
+
+
+
+
+
+
+
+
 
 
 
