@@ -29,6 +29,15 @@ MISSILE LAUNCHER
 
 
 ![2 6](https://user-images.githubusercontent.com/42692629/46331358-333cf780-c635-11e8-8f1c-bb835e0edcf5.PNG)
+![2 6 1](https://user-images.githubusercontent.com/42692629/46331404-6b443a80-c635-11e8-9514-8fc62b92d928.PNG)
+
+
+
+Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (You are allowed to use internet to explore means) 
+ 
+
+
+
 
 
 
