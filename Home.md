@@ -18,15 +18,15 @@ Task 2.2: Write Use case diagram to represent the above system
 
 ![2 2 1](https://user-images.githubusercontent.com/42692629/46332113-8e241e00-c638-11e8-9548-a2db96b15017.PNG)
 
-
-
-
-
-
-
 Task 2.3: Functional Structure (Write detailed system sub functions for each Use Case)
 
 
+
+Task 2.4: List the inputs, outputs of the system and represent black box model
+
+
+
+Task 2.5: Write the glass box representation of the above system
 
 MISSILE LAUNCHER
 
